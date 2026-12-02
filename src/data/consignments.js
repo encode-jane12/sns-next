@@ -1018,6 +1018,109 @@ origin: {
     ],
   },
 
+  'SNS-UP-KSH-021226-AB': {
+    id: 'SNS-UP-KSH-021226-AB',
+    trackingNumber: 'SNS-UP-KSH-021226-AB',
+    serviceType: 'Surface Express',
+    status: 'BOOKED',
+    statusBadgeColor: 'amber',
+    statusMessage: 'Consignment is Booked for Anil Kumar Bhasar in Jungle Shahpur, Singh Patti, Kushinagar.',
+    deliverySlot: '12th December 2026',
+    deliverySlotHighlight: '12th December 2026',
+    arrivalStatusText: 'Arriving 12th December',
+    progressPercentage: 15,
+    grossWeight: '2.5 KG',
+    volumetricWeight: '2.5 KG',
+    weightDescription: '2.5 KG',
+    dispatchedDate: '06 Dec 2026',
+    dispatchedDateTime: '06th December 2026',
+    expectedDelivery: '12th December 2026',
+    expectedDeliverySubtitle: 'On Schedule',
+    handlingTier: 'Standard Delivery',
+    handlingSubtext: 'Delivery to recipient address',
+    otp: '6148',
+
+    origin: {
+      name: 'Bangalore (Origin)',
+      facility: 'Bangalore Hub',
+      detail: 'Bangalore, Karnataka',
+      fullAddress: 'Bangalore, Karnataka',
+      city: 'Bangalore',
+      state: 'Karnataka',
+    },
+
+    destination: {
+      name: 'Kushinagar, Uttar Pradesh (Destination)',
+      facility: 'Kushinagar Delivery Hub',
+      detail: 'Jungle Shahpur, Singh Patti',
+      pin: '274304',
+      location: 'Jungle Shahpur, Singh Patti, Kushinagar',
+      fullAddress: 'Jungle Shahpur, Singh Patti, Dist- Kushinagar, Uttar Pradesh',
+    },
+
+    recipient: {
+      name: 'Anil Kumar Bhasar',
+      careOf: '',
+      landmark: 'Jungle Shahpur',
+      area: 'Singh Patti, Dist- Kushinagar',
+      stateWithPin: 'Uttar Pradesh',
+      pin: '274304',
+    },
+
+    executive: {
+      name: 'Rajesh Verma',
+      initials: 'RV',
+      designation: 'Delivery Executive',
+      rating: '4.8 / 5',
+      totalDeliveries: '1,150',
+      vehicleNumber: 'UP 57 AB 4219',
+      active: true,
+    },
+
+    support: {
+      hubName: 'Kushinagar Delivery Hub',
+      hubAddress: 'Kushinagar, Uttar Pradesh',
+      helpline: 'Not provided',
+    },
+
+    milestones: [
+      {
+        id: 1,
+        title: 'Consignment Booked',
+        timestamp: '02 Dec 2026',
+        description: 'Consignment booked for delivery to Anil Kumar Bhasar in Jungle Shahpur, Singh Patti, Dist- Kushinagar.',
+        status: 'active',
+        badge: 'BOOKED',
+        highlight: 'Scheduled Dispatch: 06th December 2026',
+        subnote: '',
+      },
+      {
+        id: 2,
+        title: 'Consignment Dispatched',
+        timestamp: '06 Dec 2026',
+        description: 'Consignment scheduled for dispatch from Bangalore Hub to Kushinagar, Uttar Pradesh.',
+        status: 'upcoming',
+      },
+      {
+        id: 3,
+        title: 'In Transit to Kushinagar',
+        timestamp: '08 Dec 2026',
+        description: 'Consignment will be in transit to Jungle Shahpur, Singh Patti, Dist- Kushinagar for delivery to Anil Kumar Bhasar.',
+        status: 'upcoming',
+        badge: 'IN TRANSIT',
+        highlight: 'Expected delivery: 12th December 2026',
+        subnote: '',
+      },
+      {
+        id: 4,
+        title: 'Delivered (Doorstep Handover)',
+        timestamp: 'Expected 12th December 2026',
+        description: 'Delivery to Anil Kumar Bhasar at the Jungle Shahpur, Singh Patti, Kushinagar address.',
+        status: 'upcoming',
+      },
+    ],
+  },
+
 };
 
 // Helper function to find a consignment by ID (case-insensitive & whitespace trimmed)

@@ -2453,6 +2453,447 @@ export const offerVerificationData = [
     project: 'Surat Metro Phase 1 (Underground Corridors & Remaining Spans)',
     status: 'Documents Pending'
   },
+  {
+    olNo: 'SNSOL0908911',
+    name: 'Shashvat Raj',
+    title: 'Deputy Manager',
+    doj: '2 February 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908912',
+    name: 'Sunil Kumar Vishwakarma',
+    title: 'Deputy Manager (EHS)',
+    doj: '15 March 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908913',
+    name: 'Anurag Singh',
+    title: 'Deputy Project Manager',
+    doj: '18 January 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908914',
+    name: 'Suraj Surendran',
+    title: 'Deputy Project Manager',
+    doj: '1 February 2027',
+    location: 'Kochi',
+    project: 'Kochi Metro Phase 2 (Pink Line)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908915',
+    name: 'Karnan S',
+    title: 'Deputy Project Manager',
+    doj: '15 March 2027',
+    location: 'Coimbatore',
+    project: 'Coimbatore International Airport Master Expansion & New Terminal',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908916',
+    name: 'Ravindra Raoji Rathod',
+    title: 'Senior Site Execution Engineer',
+    doj: '4 January 2027',
+    location: 'Nagpur',
+    project: 'Nagpur-Vijayawada Expressway',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908917',
+    name: 'Nishikant Kumar',
+    title: 'Deputy Manager (Civil)',
+    doj: '25 January 2027',
+    location: 'Patna',
+    project: 'Patna Metro Phase 1 (Underground Network: Line 1 & Line 2)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908918',
+    name: 'Jaydeep Solanki',
+    title: 'Assistant Project Manager (Electrical)',
+    doj: '15 March 2027',
+    location: 'Vadodara',
+    project: 'Vadodara High-Speed Rail (Bullet Train) Station',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908919',
+    name: 'Rajesh Kumar Satrusalya',
+    title: 'Project Manager',
+    doj: '1 March 2027',
+    location: 'Bhubaneswar',
+    project: 'Cuttack-Bhubaneswar Metro Rail',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908920',
+    name: 'Amit Kumar Gond',
+    title: 'Assistant QA/QC Manager',
+    doj: '25 January 2027',
+    location: 'Ahmedabad',
+    project: 'Sabarmati Riverfront Phase 3 (Indira Bridge to GIFT City)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908921',
+    name: 'Mohammad Akram Ansari',
+    title: 'Planning Manager',
+    doj: '28 December 2026',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908922',
+    name: 'Mohd Danish Abbasi',
+    title: 'Deputy Manager (Quality)',
+    doj: '22 March 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908923',
+    name: 'Bikash Sharma',
+    title: 'Deputy Manager (Quality)',
+    doj: '1 February 2027',
+    location: 'Kolkata',
+    project: 'Kolkata Metro Line 3 (Purple Line)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908924',
+    name: 'Nandankumar Ms',
+    title: 'Deputy Project Manager (Civil)',
+    doj: '15 January 2027',
+    location: 'Bengaluru',
+    project: 'Bengaluru Suburban Rail Project (BSRP - Corridors 2 & 4)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908925',
+    name: 'Ramachandra Padhy',
+    title: 'Senior Safety Manager',
+    doj: '25 January 2027',
+    location: 'Bhubaneswar',
+    project: 'Bhubaneswar Capital Region Ring Road (Bypass)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908926',
+    name: 'Jitendra Kumar',
+    title: 'Deputy Project Manager',
+    doj: '25 January 2027',
+    location: 'Lucknow',
+    project: 'Lucknow Metro Phase 2',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908927',
+    name: 'Umesh Kumar',
+    title: 'Assistant Manager (Planning & Billing)',
+    doj: '25 January 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908928',
+    name: 'Sachin Awasthi',
+    title: 'Assistant Manager (Project)',
+    doj: '22 March 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908929',
+    name: 'Ravi Singh',
+    title: 'Deputy Project Manager (Civil)',
+    doj: '15 February 2027',
+    location: 'Lucknow',
+    project: 'Lucknow Metro Phase 2',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908930',
+    name: 'Hamidullah Sharief',
+    title: 'Project Manager (Civil)',
+    doj: '22 February 2027',
+    location: 'Hyderabad',
+    project: 'Hyderabad Metro Phase 2 (Airport & Radial Corridors)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908931',
+    name: 'Sanjeev Lohia',
+    title: 'Lead Engineer (Electrical)',
+    doj: '15 February 2027',
+    location: 'Noida',
+    project: 'Aqua Line Metro: Botanical Garden to Sector 142 Link',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908932',
+    name: 'Rafiq Ahmad Pirzada',
+    title: 'Assistant Project Manager (Civil)',
+    doj: '18 January 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908933',
+    name: 'Gurugubelli Jagadeesh',
+    title: 'Deputy Manager (QA/QC)',
+    doj: '22 March 2027',
+    location: 'Vishakhapatnam',
+    project: 'Visakhapatnam Metro Rail (Phase 1)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908934',
+    name: 'Rupesh Rajaram Dhuri',
+    title: 'Assistant Manager - Civil',
+    doj: '18 February 2027',
+    location: 'Mumbai',
+    project: 'Thane–Borivali Twin Tunnel Project',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908935',
+    name: 'Fakrudheen',
+    title: 'Deputy Manager (Quality)',
+    doj: '11 January 2027',
+    location: 'Coimbatore',
+    project: 'Coimbatore International Airport Master Expansion & New Terminal',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908936',
+    name: 'Abhinav Kumar',
+    title: 'Deputy Manager - Structures',
+    doj: '25 January 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908937',
+    name: 'Rahul Kumar Chaurasiya',
+    title: 'Senior Site Engineer',
+    doj: '15 January 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908938',
+    name: 'Shubham Pal',
+    title: 'Senior Civil Engineer',
+    doj: '20 January 2027',
+    location: 'Jaipur',
+    project: 'Jaipur Metro Phase 2 (Orange Line)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908939',
+    name: 'Afroj Alam',
+    title: 'Deputy Quality Manager',
+    doj: '22 February 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908940',
+    name: 'Rameshwar Singh',
+    title: 'Senior Manager - Project',
+    doj: '18 February 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908941',
+    name: 'Aawej Faruk Bagwan',
+    title: 'Deputy Project Manager',
+    doj: '1 February 2027',
+    location: 'Pune',
+    project: 'Pune Metro Phase 2 (Line 4 & Line 4A Extensions)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908942',
+    name: 'Amol Bakshi',
+    title: 'Deputy Manager',
+    doj: '18 January 2027',
+    location: 'Mumbai',
+    project: 'Thane–Borivali Twin Tunnel Project',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908943',
+    name: 'Subhamoy Patra',
+    title: 'Assistant Manager (EHS)',
+    doj: '22 March 2027',
+    location: 'Kolkata',
+    project: 'Kolkata Metro Line 3 (Purple Line)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908944',
+    name: 'Sanjay Raikwar',
+    title: 'Deputy Manager Quality (Civil)',
+    doj: '1 February 2027',
+    location: 'Indore',
+    project: 'Indore Metro (The Yellow Line)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908945',
+    name: 'M Rajanandan Sathy',
+    title: 'Deputy Manager - EHS',
+    doj: '1 February 2027',
+    location: 'Ahmedabad',
+    project: 'Sabarmati Riverfront Phase 3 (Indira Bridge to GIFT City)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908946',
+    name: 'Rajnish Kumar Pandey',
+    title: 'Assistant Manager Quality',
+    doj: '1 February 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908947',
+    name: 'Patel CharminKumar Rakeshbhai',
+    title: 'Construction Manager',
+    doj: '20 January 2027',
+    location: 'Ahmedabad',
+    project: 'Sabarmati Riverfront Phase 3 (Indira Bridge to GIFT City)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908948',
+    name: 'Shivanand Tiwari',
+    title: 'Senior HSE Officer',
+    doj: '15 February 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908949',
+    name: 'Sandeep Kumar',
+    title: 'Deputy Manager (EHS)',
+    doj: '7 June 2027',
+    location: 'Vishakhapatnam',
+    project: 'Visakhapatnam Metro Rail (Phase 1)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908950',
+    name: 'Tarun Kumar',
+    title: 'Deputy Project Manager (Civil)',
+    doj: '1 February 2027',
+    location: 'Hyderabad',
+    project: 'Rajiv Gandhi International Airport (RGIA - Shamshabad) Mega Expansion Phase 2',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908951',
+    name: 'Prasad Deshmukh',
+    title: 'Deputy Manager (Planning)',
+    doj: '22 February 2027',
+    location: 'Pune',
+    project: 'Pune Metro Phase 2 (Line 4 & Line 4A Extensions)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908952',
+    name: 'Soumen Das',
+    title: 'Assistant Manager - Quality',
+    doj: '1 February 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908953',
+    name: 'Azim Ahmad Chaudhary',
+    title: 'Deputy Manager - Maintenance',
+    doj: '22 February 2027',
+    location: 'Pune',
+    project: 'Pune Metro Phase 2 (Line 4 & Line 4A Extensions)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908954',
+    name: 'Divyesh Ramani',
+    title: 'Quality Manager',
+    doj: '25 January 2027',
+    location: 'Ahmedabad',
+    project: 'Sabarmati Riverfront Phase 3 (Indira Bridge to GIFT City)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908955',
+    name: 'Ayaz Jilani',
+    title: 'Senior Engineer (QA/QC)',
+    doj: '25 January 2027',
+    location: 'Delhi',
+    project: 'Delhi Metro Phase 4 (Golden Line Extension)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908956',
+    name: 'Akash Sharma',
+    title: 'Deputy Manager (Quality)',
+    doj: '8 February 2027',
+    location: 'Gurugram',
+    project: 'Gurugram Metro Rail Extension (HUDA City Centre to Cyber City Ring)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908957',
+    name: 'Jitendra Mirchandani',
+    title: 'Senior QA QC Manager',
+    doj: '22 February 2027',
+    location: 'Ahmedabad',
+    project: 'Sabarmati Riverfront Phase 3 (Indira Bridge to GIFT City)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908958',
+    name: 'Md Mahtab Hussain',
+    title: 'Assistant Manager (Civil)',
+    doj: '18 January 2027',
+    location: 'Pune',
+    project: 'Pune Metro Phase 2 (Line 4 & Line 4A Extensions)',
+    status: 'Documents Pending'
+  },
+  {
+    olNo: 'SNSOL0908959',
+    name: 'Rishab Dewangan',
+    title: 'Senior Maintenance Manager',
+    doj: '25 March 2027',
+    location: 'Raipur',
+    project: 'Raipur-Dhanbad Economic Corridor (NH-43)',
+    status: 'Documents Pending'
+  },
 ];
 
 const OfferVerification = () => {
